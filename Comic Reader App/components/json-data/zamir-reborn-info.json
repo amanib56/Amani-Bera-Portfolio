@@ -1,0 +1,122 @@
+{
+  "storyTitle": "Zamir Reborn",
+  "author": "Majudu",
+  "genre": "Fantasy, Action, Adventure, Magic, Time Travel",
+  "releaseDate": "2023-07-14",
+  "coverArt": "cover_art_zamir_reborn.jpg",
+  "synopsis": "What if you could rewrite your past mistakes and start a new future? In a world where magic determines your worth, Adriel Zamir, once the scum of the earth, goes back to the past to his powerless childhood, with a desire for vengeance against those who have wronged him back then. Yet, as an opportunity for a new path in life emerges, Adriel is left with a question lingering in his mind, one that his past trauma holds him back from answering.",
+  "volumes": [
+    {
+      "volume": 1,
+      "volumeCover": "volume1-cover.jpg",
+      "chapters": [
+        {
+          "chapter": 1,
+          "volume": 1,
+          "title": "Look back and be proud",
+          "icon": "Chapter_1_Icon.jpg",
+          "releaseDate": "2023-07-28",
+          "pages": 50,
+          "likes": 0,
+          "comments": []
+        },
+        {
+          "chapter": 2,
+          "volume": 1,
+          "title": "Null",
+          "icon": "Chapter_2_Icon.jpg",
+          "releaseDate": "2023-08-11",
+          "pages": 18,
+          "likes": 0,
+          "comments": []
+        },
+        {
+          "chapter": 3,
+          "volume": 1,
+          "title": "Anything for Power",
+          "icon": "Chapter_3_Icon.jpg",
+          "releaseDate": "2023-08-25",
+          "pages": 20,
+          "likes": 0,
+          "comments": []
+        },
+        {
+          "chapter": 4,
+          "volume": 1,
+          "title": "Memories Resurfaced",
+          "icon": "Chapter_4_Icon.jpg",
+          "releaseDate": "2023-09-08",
+          "pages": 22,
+          "likes": 0,
+          "comments": []
+        },
+        {
+          "chapter": 5,
+          "volume": 1,
+          "title": "Rebellion",
+          "icon": "Chapter_5_Icon.jpg",
+          "releaseDate": "2023-09-24",
+          "pages": 23,
+          "likes": 0,
+          "comments": []
+        },
+        {
+          "chapter": 6,
+          "volume": 1,
+          "title": "Cooperate",
+          "icon": "Chapter_6_Icon.jpg",
+          "releaseDate": "2023-10-24",
+          "pages": 18,
+          "likes": 0,
+          "comments": []
+        },
+        {
+          "chapter": 7,
+          "volume": 1,
+          "title": "The Symbol",
+          "icon": "Chapter_7_Icon.jpg",
+          "releaseDate": "2023-11-24",
+          "pages": 20,
+          "likes": 0,
+          "comments": []
+        },
+        {
+          "chapter": 8,
+          "volume": 1,
+          "title": "Putting it Aside",
+          "icon": "Chapter_8_Icon.jpg",
+          "releaseDate": "2023-12-24",
+          "pages": 27,
+          "likes": 0,
+          "comments": []
+        }
+      ]
+    },
+    {
+    "volume": 2,
+      "volumeCover": "volume2-cover.jpg",
+      "chapters": [
+        {
+          "chapter": 9,
+          "volume": 2,
+          "title": "My Reason",
+          "icon": "Chapter_9_Icon.jpg",
+          "releaseDate": "2024-01-28",
+          "pages": 20,
+          "likes": 0,
+          "comments": []
+        },
+        {
+          "chapter": 10,
+          "volume": 2,
+          "title": "Gate to Torah",
+          "icon": "Chapter_10_Icon.jpg",
+          "releaseDate": "2024-06-11",
+          "pages": 20,
+          "likes": 0,
+          "comments": []
+        }
+      ]
+    }
+  ]
+}

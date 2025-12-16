@@ -1,0 +1,33 @@
+# Build outputs
+/build/
+/dist/
+/out/
+bin/
+
+# Generated documentation
+/doc/
+/javadoc/
+
+# IDE files
+.idea/
+.vscode/
+nbproject/
+.classpath
+.project
+.settings/
+*.iml
+*.eml
+*.userlibraries
+
+# Runtime files
+repository.ser
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled Java classes
+*.class
+
+# JAR files (uncomment if you want to exclude JARs)
+# *.jar
